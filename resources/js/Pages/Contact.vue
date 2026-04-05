@@ -72,7 +72,7 @@
                                 </div>
                                 <div>
                                     <h3 class="text-lg font-serif mb-1">Plats</h3>
-                                    <p class="text-neutral-400 font-light">Simrishamn, Österlen</p>
+                                    <p class="text-neutral-400 font-light">Sonnarp, Örkelljunga</p>
                                     <p class="text-neutral-500 font-light text-sm">Vi täcker hela Skåne och södra Sverige</p>
                                 </div>
                             </div>
@@ -85,8 +85,8 @@
                                 </div>
                                 <div>
                                     <h3 class="text-lg font-serif mb-1">E-post</h3>
-                                    <a href="mailto:info@cjgraphics.se" class="text-amber-400 font-light hover:text-amber-300 transition-colors">
-                                        info@cjgraphics.se
+                                    <a href="mailto:christian@cjgraphics.se" class="text-amber-400 font-light hover:text-amber-300 transition-colors">
+                                        christian@cjgraphics.se
                                     </a>
                                 </div>
                             </div>

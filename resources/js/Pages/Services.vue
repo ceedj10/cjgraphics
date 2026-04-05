@@ -17,12 +17,7 @@
                 <!-- Stillbilder -->
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                     <div class="aspect-[4/3] bg-neutral-800 overflow-hidden">
-                        <div class="w-full h-full bg-gradient-to-br from-amber-900/20 to-neutral-800 flex items-center justify-center">
-                            <svg class="w-20 h-20 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
-                            </svg>
-                        </div>
+                        <img src="/images/service-foto.jpg" alt="Drönarfotografi av landskap" class="w-full h-full object-cover" />
                     </div>
                     <div>
                         <h2 class="text-3xl md:text-4xl font-serif mb-6">Fotografi <span class="italic text-amber-400">från ovan</span></h2>
@@ -55,22 +50,14 @@
                         </ul>
                     </div>
                     <div class="order-1 lg:order-2 aspect-[4/3] bg-neutral-800 overflow-hidden">
-                        <div class="w-full h-full bg-gradient-to-br from-neutral-800 to-amber-900/20 flex items-center justify-center">
-                            <svg class="w-20 h-20 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                            </svg>
-                        </div>
+                        <img src="/images/service-film.jpg" alt="Drönarfilm av landskap" class="w-full h-full object-cover" />
                     </div>
                 </div>
 
                 <!-- Dokumentering -->
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                     <div class="aspect-[4/3] bg-neutral-800 overflow-hidden">
-                        <div class="w-full h-full bg-gradient-to-br from-amber-900/20 to-neutral-800 flex items-center justify-center">
-                            <svg class="w-20 h-20 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="0.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-                            </svg>
-                        </div>
+                        <img src="/images/service-dokumentering.jpg" alt="Dokumentering av byggprojekt" class="w-full h-full object-cover" />
                     </div>
                     <div>
                         <h2 class="text-3xl md:text-4xl font-serif mb-6">Dokumentering av <span class="italic text-amber-400">projekt</span></h2>

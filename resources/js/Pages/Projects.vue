@@ -33,11 +33,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <div v-for="project in filteredProjects" :key="project.title"
                          class="group relative overflow-hidden aspect-[4/3] bg-neutral-800 cursor-pointer">
-                        <div class="w-full h-full bg-gradient-to-br from-neutral-800 to-neutral-700 transition-transform duration-700 group-hover:scale-110">
-                            <div class="w-full h-full flex items-center justify-center">
-                                <span class="text-neutral-600 text-sm">{{ project.title }}</span>
-                            </div>
-                        </div>
+                        <img :src="project.image" :alt="project.title" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                         <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         <div class="absolute bottom-0 left-0 right-0 p-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
                             <p class="text-amber-400 text-xs uppercase tracking-wider mb-1">{{ project.category }}</p>
@@ -78,15 +74,14 @@ const categories = [
 ];
 
 const projects = [
-    { title: 'Gård i Simrishamn', category: 'gård', description: 'Överblick av lantbruksfastighet' },
-    { title: 'Villaområde Kivik', category: 'fastighet', description: 'Flygfoto av bostadsområde' },
-    { title: 'Kyrka i Österlen', category: 'kyrka', description: 'Medeltida kyrka ovanifrån' },
-    { title: 'Rondell Simrishamn', category: 'byggprojekt', description: 'Dokumentering under uppförande' },
-    { title: 'Lantgård Tomelilla', category: 'gård', description: 'Panorama över åkermark' },
-    { title: 'Nybygge Brantevik', category: 'byggprojekt', description: 'Byggdokumentation' },
-    { title: 'Herrgård Österlen', category: 'fastighet', description: 'Historisk fastighet från ovan' },
-    { title: 'S:t Olofs kyrka', category: 'kyrka', description: 'Kyrka med omgivningar' },
-    { title: 'Industriområde Simrishamn', category: 'fastighet', description: 'Flygbild av verksamhetsområde' },
+    { title: 'Plantskola i Blekinge', category: 'gård', description: 'Överblick av plantskoleverkamhet', image: '/images/project-gard-simrishamn.jpg' },
+    { title: 'Lantbruksfastighet Skepparslöv', category: 'fastighet', description: 'Flygfoto av lantbruksfastighet i Skepparslöv', image: '/images/project-lantbruksfastighet-skepparslov.jpg' },
+    { title: 'Granskog', category: 'skog', description: 'Flygfoto av granskog', image: '/images/project-granskog.jpg' },
+    { title: 'Rondell Simrishamn', category: 'byggprojekt', description: 'Dokumentering under uppförande', image: '/images/project-rondell-simrishamn.jpg' },
+    { title: 'Åkermark', category: 'gård', description: 'Panorama över åkermark', image: '/images/project-lantgard-tomelilla.jpg' },
+    { title: 'Lantbruksfastighet', category: 'fastighet', description: 'Lantbruksfastighet från ovan', image: '/images/project-herrgard-osterlen.jpg' },
+    { title: 'Vemmentorpasjön', category: 'sjö', description: 'Flygfoto av Vemmentorpasjön', image: '/images/project-vementorpasjon.jpg' },
+    { title: 'Hamnen Simrishamn', category: 'fastighet', description: 'Flygbild av hamnen i Simrishamn', image: '/images/project-hamnen-simrishamn.jpg' },
 ];
 
 const filteredProjects = computed(() => {

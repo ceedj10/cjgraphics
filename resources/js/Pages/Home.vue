@@ -55,14 +55,10 @@
                     </div>
                     <div class="grid grid-cols-2 gap-4">
                         <div class="aspect-[3/4] bg-neutral-800 rounded-sm overflow-hidden group">
-                            <div class="w-full h-full bg-gradient-to-br from-amber-900/20 to-neutral-800 flex items-center justify-center">
-                                <span class="text-neutral-600 text-sm">Drönarbild 1</span>
-                            </div>
+                            <img src="/images/about-1.jpg" alt="Drönarbild av gård" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                         </div>
                         <div class="aspect-[3/4] bg-neutral-800 rounded-sm overflow-hidden mt-8">
-                            <div class="w-full h-full bg-gradient-to-br from-neutral-800 to-amber-900/20 flex items-center justify-center">
-                                <span class="text-neutral-600 text-sm">Drönarbild 2</span>
-                            </div>
+                            <img src="/images/about-2.jpg" alt="Drönarbild av sjölandskap" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                         </div>
                     </div>
                 </div>
@@ -133,7 +129,7 @@
                 </h2>
                 <p class="text-neutral-400 font-light text-lg max-w-2xl mx-auto mb-12 leading-relaxed">
                     Fotografi från ovan kan vara en fantastisk present. Till exempel för någon som har bott på sin gård i hela livet.
-                    Tänk att få se sin gård uppifrån!
+                    Tänk att få se sin gård <i>från ovan!</i>   
                 </p>
                 <Link href="/kontakt"
                       class="inline-block px-10 py-5 bg-amber-400 text-neutral-950 font-medium uppercase tracking-wider text-sm hover:bg-amber-300 transition-all duration-300">
