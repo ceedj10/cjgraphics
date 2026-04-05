@@ -84,8 +84,8 @@
                         <h4 class="text-sm uppercase tracking-widest text-amber-400 mb-4">Kontakt</h4>
                         <div class="space-y-3 text-neutral-400 font-light">
                             <p>Christian Jönsson</p>
-                            <p>Simrishamn, Sverige</p>
-                            <a href="mailto:info@cjgraphics.se" class="block hover:text-white transition-colors">info@cjgraphics.se</a>
+                            <p>Skåne, Sverige</p>
+                            <a href="mailto:christian@cjgraphics.se" class="block hover:text-white transition-colors">christian@cjgraphics.se</a>
                         </div>
                     </div>
                 </div>
